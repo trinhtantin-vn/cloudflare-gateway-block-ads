@@ -363,6 +363,7 @@ ackcdn.net
 acobt.tech
 acp-demo.adblade.com
 acp-sh.adblade.com
+acquirecardedsullen.com
 acquiredeceasedundress.com
 acrdb.alphonso.tv
 acridtwist.com
@@ -2147,6 +2148,7 @@ ae.brand-display.com
 ae.pubmatic.com
 aeffe3nhrua5hua.com
 aegis.qq.com
+aelionvel.com
 aelwynvel.com
 aem-collector-22ylcwym.kgslb.com
 aem-collector.daumkakao.io
@@ -2459,6 +2461,7 @@ alt4.googleanalytics.com
 alternativa.themoneytizer.com
 alternativas.themoneytizer.com
 alternativecpmgate.com
+alwfuwanl.in
 alwingulla.com
 alwxamfivx.com
 alys.bilsyndication.com
@@ -3530,6 +3533,7 @@ astat.nikkei.com
 astonishlandmassnervy.com
 astraon255.net
 astrategy.beacon.qq.com
+astronautlividlyreformer.com
 aswpsdkeu.com
 aswpsdkus.com
 async-px-eu.dynamicyield.com
@@ -3648,6 +3652,7 @@ awaps.yandex.ru
 awembd.com
 awempire.com
 aweprt.com
+awesomeoval.me
 awhilediplomagloss.com
 awin1.com
 awjojjrimaf.in
@@ -4020,6 +4025,7 @@ bi-events-collector.spot.im
 bi.vhost.vn
 bi.yeshen.com
 bicolourprepossessstrong.com
+bicotbohfma.in
 bid-apac.onetag-sys.com
 bid-eu.onetag-sys.com
 bid-g.onetag-sys.com
@@ -4166,6 +4172,7 @@ bm-use1.smadex.com
 bm.annonce.cz
 bm.moatads.com
 bmmads.com
+bmnejivbdr.com
 bmycupptafr.com
 bncloudfl.com
 bngpt.com
@@ -7568,6 +7575,7 @@ flint.defybrick.com
 floitcarites.com
 floodingonion.com
 floodprincipal.com
+floor.pbxai.com
 floralrichardapprentice.com
 flowerstreatment.com
 flowgo.com
@@ -7715,6 +7723,7 @@ fwmrm.net
 fwvc.adsafeprotected.com
 fxclix.com
 fxstyle.net
+fxtfdnbwlp.com
 fxx5.com
 fyber.com
 fzip.thanhnien.vn
@@ -8127,6 +8136,7 @@ greatdexchange.com
 greedseed.world
 green.erne.co
 greenplasticdua.com
+greentrafsa.com
 grey.erne.co
 greystripe.com
 grid-bidder.criteo.com
@@ -9457,6 +9467,7 @@ kitchen.juicer.cc
 kiynew.com
 kjdvn1340-ads.blogspot.com
 kkdeldurlxjjcz.com
+kl.expwycheapie.com
 klangoo.com
 klclick1.com
 klick.vn
@@ -9614,6 +9625,7 @@ lb3.aaxads.com
 lbn.ru
 lbs.eu-1-id5-sync.com
 lby2kd27c.com
+lc.corinnesegue.rest
 lciapi.ninthdecimal.com
 lcs.loginfra.com
 ldap.a4.tl
@@ -9986,15 +9998,3 @@ log16-normal.capcutapi.com
 log2.adsplay.net
 log2.cmpassport.com
 log2.sina.cn
-log2.spotify.com
-log3.adsplay.net
-log32-normal-sg.capcutapi.com
-log32-normal.capcutapi.com
-log4.adsplay.net
-log4x.nixcdn.com
-loga2.doubleverify.com
-logall.doubleverify.com
-logapi.misa.com.vn
-logapi.tv.naver.com
-logbak.hicloud.com
-logen.vietnamplus.vn
