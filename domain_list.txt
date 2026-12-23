@@ -769,6 +769,7 @@ adeumssp.com
 adevents.msn.com
 adeventtracker.spotify.com
 adeventtrackermonitoring.spotify.com
+adexchange.connatix.com
 adexchange.djaxadserver.com
 adexchangeclear.com
 adexchangegate.com
@@ -1678,6 +1679,7 @@ adserver.bizhat.com
 adserver.break-even.it
 adserver.cams.com
 adserver.com
+adserver.connatix.com
 adserver.cxad.cxense.com
 adserver.digitoday.com
 adserver.exoticads.com
@@ -3411,7 +3413,6 @@ as.ad-brix.com
 as.ad4m.at
 as.adlooxtracking.com
 as.casalemedia.com
-as.cdn5.onthe.io
 as.innity.com
 as.realclick.vn
 as.sexad.net
@@ -4017,6 +4018,7 @@ beyondsecurity.com
 bfmio.com
 bfwzpynoz.com
 bg4nxu2u5t.com
+bgtwknxqlpp.com
 bh.contextweb.com
 bharalhallahs.com
 bhcumsc.com
@@ -4307,6 +4309,7 @@ browser-intake-us5-datadoghq.com
 browser-update.org
 browser.events.data.msn.com
 browsiprod.com
+brtggxecmgxexa.com
 bruisebaseball.com
 brutishlylifevoicing.com
 brygella.com
@@ -4637,6 +4640,7 @@ cd.cococx.com
 cd.ladsp.com
 cd.ladsp.jp
 cd.navdmp.com
+cdm.connatix.com
 cdn-0.d41.co
 cdn-3.convertexperiments.com
 cdn-a.amazon-adsystem.com
@@ -5092,6 +5096,8 @@ cdn2.pubexchange.com
 cdn2.specificmedia.com
 cdn2.tagcommander.com
 cdn2.teads.tv
+cdn22904910.ahacdn.me
+cdn26121759.ahacdn.me
 cdn28786515.ahacdn.me
 cdn3.adspeed.net
 cdn3.aniview.com
@@ -5108,10 +5114,11 @@ cdn45602216.ahacdn.me
 cdn45892007.ahacdn.me
 cdn46501877.ahacdn.me
 cdn4ads.com
-cdn5.onthe.io
 cdn5.proadscdn.com
+cdn54405831.ahacdn.me
 cdn61962044.ahacdn.me
 cdn62004373.ahacdn.me
+cdn62542989.ahacdn.me
 cdn65182383.ahacdn.me
 cdn72891311.ahacdn.me
 cdn77.cityads.com
@@ -5724,6 +5731,7 @@ confluence.indoleads.com
 confluence.outbrain.com
 confluence.smaato.net
 congnb.analytics.saas-vn.network
+conjecturalair-shiponce.com
 conjunctionrepresentativepowerless.com
 connatix-supply-partners.tremorhub.com
 connect-metrics-collector.s-onetag.com
@@ -6257,6 +6265,7 @@ da.mossturbo.com
 da.toponadss.com
 daa.pbbl.co
 dable.io
+dabzkorak.in
 dacdn.pushcrew.com
 dadgah.org
 dads.wedobest.com.cn
@@ -6728,7 +6737,6 @@ dnhfi5nn2dt67.cloudfront.net
 dnn506yrbagrg.cloudfront.net
 dnsbak.mediaz.vn
 do-not-tracker.org
-do.onthe.io
 dockwhip.com
 doctorwho.outbrain.com
 domaining.in
@@ -7223,7 +7231,6 @@ eu-west-endpoint.rtbsuperhub.com
 eu-west.load.exelator.com
 eu.adpicmedia.net
 eu.api.fpjs.io
-eu.cdn5.onthe.io
 eu.creativecdn.com
 eu.data.logs.insight.rapid7.com
 eu.smrtb.com
@@ -7324,6 +7331,7 @@ events.split.io
 events.statsigapi.net
 events.steelhousemedia.com
 events.tapjoy.com
+events.telemetry.data.nvidia.com
 events.tremorhub.com
 events3alt.adcolony.com
 eventserver-eastus.trafficmanager.idsp.inmobi.com
@@ -7488,7 +7496,6 @@ faultycanvas.com
 fav-cdn.a-mo.net
 fav.a-mo.net
 fb.adsrvr.org
-fb.onthe.io
 fbapi.sd.duapps.com
 fbcdn2.com
 fbgbskzvbvzokr.com
@@ -7592,6 +7599,7 @@ flux-adserver.com
 fly-ads.net
 flygame.io
 flyingsquirellsmooch.com
+fmituzwu.de
 fmlabsonline.cpm.ak-is2.net
 fnbauniukvi.com
 fnzocmpkp.com
@@ -8451,6 +8459,7 @@ hpyrdr.com
 hpzplstvlj.com
 hq1.appsflyer.com
 hqhxfrcxxky.com
+hqoobutlpmuai.com
 hrm.novaon.asia
 hrm2.novaon.asia
 hs-analytics.net
@@ -8938,6 +8947,7 @@ infor.marketolive.com
 information.com
 informer.yandex.ru
 infox.sg
+infoxnet.org
 ing-district.clicktale.net
 ing.clicktale.net
 ingage.tech
@@ -9494,6 +9504,7 @@ kontera.com
 korgiejoinyou.com
 kostprice.com
 koudas.alphonso.tv
+kqulinyfwbkyef.com
 kqzyfj.com
 kraken.production.us-east-1.kops.kargo.com
 kras.ad4m.at
@@ -9987,14 +9998,3 @@ log.xoso.com.vn
 log.ys7.com
 log.zalo.video
 log.zamba.vn
-log.zingmp3.vn
-log.zingnews.vn
-log.znews.vn
-log1.adsplay.net
-log1.cmpassport.com
-log16-normal-sg.capcutapi.com
-log16-normal-us-ttp.capcutapi.us
-log16-normal.capcutapi.com
-log2.adsplay.net
-log2.cmpassport.com
-log2.sina.cn
